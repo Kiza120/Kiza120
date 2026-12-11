@@ -10,4 +10,4 @@ A personal, AI-assisted project using Python, SQL, and SQLite. It validates synt
 - **SLA reporting:** compare elapsed and business-hours rules without mixing open-ticket risk with closed-ticket performance.
 - **Reproducibility:** run the examples locally or inspect the sample outputs on GitHub.
 
-[Explore the project](https://github.com/Kiza120/Ticket-sla-pipeline) · [LinkedIn](https://hu.linkedin.com/in/renata-golisz-41b277171)
+[Explore the project](https://github.com/Kiza120/Ticket-sla-pipeline) · [Live dashboard](https://kiza120.github.io/Ticket-sla-pipeline/dashboard/) · [Automated checks](https://github.com/Kiza120/Ticket-sla-pipeline/actions/workflows/tests.yml) · [LinkedIn](https://hu.linkedin.com/in/renata-golisz-41b277171)
