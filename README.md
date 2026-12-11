@@ -1,16 +1,13 @@
-## Hi there 👋
+# Renata Golisz
 
-<!--
-**Kiza120/Kiza120** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in IT service desk and queue management and study Big Data. My portfolio starts with a question from the service desk: **Which tickets need attention now, and which met their SLA?**
 
-Here are some ideas to get you started:
+## Featured project: Ticket SLA Pipeline
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A personal, AI-assisted project using Python, SQL, and SQLite. It validates synthetic ticket records, separates invalid rows and duplicates, and reports open risks and closed-ticket performance by queue and priority.
+
+- **Data quality:** reconcile input, accepted, invalid, and duplicate rows.
+- **SLA reporting:** compare elapsed and business-hours rules without mixing open-ticket risk with closed-ticket performance.
+- **Reproducibility:** run the examples locally or inspect the sample outputs on GitHub.
+
+[Explore the project](https://github.com/Kiza120/Ticket-sla-pipeline) · [LinkedIn](https://hu.linkedin.com/in/renata-golisz-41b277171)
